@@ -1,0 +1,23 @@
+h2 {
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+}
+
+p {
+  margin: 0.25rem 0;
+  font-size: 0.95rem;
+}
+
+button {
+  margin-top: 1rem;
+  padding: 0.5rem 0.9rem;
+  border-radius: 4px;
+  border: 1px solid #1976d2;
+  background: #1976d2;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #145ba4;
+}

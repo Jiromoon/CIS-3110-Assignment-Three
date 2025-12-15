@@ -1,0 +1,24 @@
+<h2>Movie Catalog</h2>
+
+<div class="top-bar">
+  <input
+    type="text"
+    placeholder="Search movies..."
+    (input)="updateSearch($any($event.target).value)"
+    class="search-box"
+  />
+</div>
+
+<div class="movie-grid">
+  <div *ngFor="let movie of filteredMovies" class="movie-card">
+    <h3>
+      <a [routerLink]="['/movies', movie.id]">
+        {{ movie.title }} ({{ movie.year }})
+      </a>
+    </h3>
+    <p><strong>Genre:</strong> {{ movie.genre }}</p>
+    <p><strong>Director:</strong> {{ movie.director }}</p>
+    <p><strong>Rating:</strong> {{ movie.rating }}/10</p>
+    <p><strong>Duration:</strong> {{ movie.durationMinutes }} min</p>
+  </div>
+</div>

@@ -1,0 +1,94 @@
+/* Title */
+h2 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+/* Search bar container */
+.top-bar {
+  margin-bottom: 1rem;
+}
+
+/* Search box styling */
+.search-box {
+  padding: 0.5rem 0.75rem;
+  width: 260px;
+  max-width: 100%;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  font-size: 0.95rem;
+}
+
+/* ================================
+   GRID LAYOUT – 5 COLUMNS DESKTOP
+   ================================ */
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+/* ================================
+   MOVIE CARD STYLING
+   ================================ */
+.movie-card {
+  background: #ffffff;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+  padding: 0.75rem 1rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.movie-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.movie-card h3 {
+  margin: 0 0 0.25rem 0;
+  font-size: 1rem;
+  line-height: 1.2rem;
+}
+
+.movie-card a {
+  color: #1976d2;
+  text-decoration: none;
+}
+
+.movie-card a:hover {
+  text-decoration: underline;
+}
+
+.movie-card p {
+  margin: 0.15rem 0;
+  font-size: 0.85rem;
+  color: #333;
+}
+
+/* ================================
+   RESPONSIVE BREAKPOINTS
+   ================================ */
+
+/* Medium screens: 3 columns */
+@media (max-width: 1200px) {
+  .movie-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Small screens: 2 columns */
+@media (max-width: 800px) {
+  .movie-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Phones: 1 column */
+@media (max-width: 500px) {
+  .movie-grid {
+    grid-template-columns: 1fr;
+  }
+}

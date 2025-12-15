@@ -1,0 +1,21 @@
+<div *ngIf="movie; else notFound">
+  <h2>{{ movie.title }} ({{ movie.year }})</h2>
+
+  <p><strong>Genre:</strong> {{ movie.genre }}</p>
+  <p><strong>Director:</strong> {{ movie.director }}</p>
+  <p><strong>Rating:</strong> {{ movie.rating }}/10</p>
+  <p><strong>Duration:</strong> {{ movie.durationMinutes }} minutes</p>
+
+  <p style="margin-top: 12px; max-width: 500px;">
+    {{ movie.description }}
+  </p>
+
+  <button routerLink="/movies" style="margin-top: 20px;">
+    ⬅ Back to catalog
+  </button>
+</div>
+
+<ng-template #notFound>
+  <p>Movie not found.</p>
+  <button routerLink="/movies">Back to catalog</button>
+</ng-template>
